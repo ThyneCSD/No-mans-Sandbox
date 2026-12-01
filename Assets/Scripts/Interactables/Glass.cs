@@ -15,7 +15,7 @@ public class Glass : MonoBehaviour
     {
         if (boxCollider != null)
         {
-            boxCollider.isTrigger = false;
+            boxCollider.isTrigger = true;
         }
     }
 }

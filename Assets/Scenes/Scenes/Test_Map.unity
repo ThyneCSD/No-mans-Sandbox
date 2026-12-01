@@ -4968,7 +4968,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -5523,7 +5523,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -5648,7 +5648,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -5773,7 +5773,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -6723,9 +6723,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d99bf4a02bc41840887eb944e25c2d0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwitchImages
-  isglass: 1
-  glassTrue: {fileID: 2800000, guid: 5321e88c0a03a95e1addc5a8a611544d, type: 3}
-  glassFalse: {fileID: 2800000, guid: d6ea2ec616c89c85c83e41435aa6628c, type: 3}
+  isglass: 0
+  glassTrue: {fileID: 2800000, guid: d6ea2ec616c89c85c83e41435aa6628c, type: 3}
+  glassFalse: {fileID: 2800000, guid: 5321e88c0a03a95e1addc5a8a611544d, type: 3}
 --- !u!114 &1599658129
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6746,7 +6746,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 5321e88c0a03a95e1addc5a8a611544d, type: 3}
+  m_Texture: {fileID: 2800000, guid: d6ea2ec616c89c85c83e41435aa6628c, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -8485,7 +8485,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
