@@ -6723,7 +6723,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d99bf4a02bc41840887eb944e25c2d0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwitchImages
-  isglass: 0
+  isglass: 1
   glassTrue: {fileID: 2800000, guid: d6ea2ec616c89c85c83e41435aa6628c, type: 3}
   glassFalse: {fileID: 2800000, guid: 5321e88c0a03a95e1addc5a8a611544d, type: 3}
 --- !u!114 &1599658129
