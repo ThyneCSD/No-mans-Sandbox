@@ -6313,7 +6313,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2e836f5ea2d65045aba37f409bdf5bf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fan
-  fanSpeed: 10
+  fanSpeed: 0
   isPowerOn: 0
 --- !u!65 &1549112947
 BoxCollider:
@@ -9133,6 +9133,18 @@ PrefabInstance:
     - target: {fileID: 5705049088663288216, guid: e7d2ee1829004594baef60947edc09fd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249221051213607556, guid: e7d2ee1829004594baef60947edc09fd, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249221051213607556, guid: e7d2ee1829004594baef60947edc09fd, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1549112946}
+    - target: {fileID: 7249221051213607556, guid: e7d2ee1829004594baef60947edc09fd, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetFanSpeed
       objectReference: {fileID: 0}
     - target: {fileID: 7809440359776972355, guid: e7d2ee1829004594baef60947edc09fd, type: 3}
       propertyPath: m_LocalPosition.x
