@@ -610,10 +610,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96ab85b3659c15148ac2034c3dc6b793, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FanButton
-  fan: {fileID: 0}
+  fan: {fileID: 1549112946}
   cooldown: 0.5
-  powerOnImage: {fileID: 0}
-  powerOffImage: {fileID: 0}
+  powerOnImage: {fileID: 2002174844}
+  powerOffImage: {fileID: 1869065386}
 --- !u!4 &145187129 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 416390, guid: c76d2d3504ddb4847940a815cad04644, type: 3}
@@ -4133,7 +4133,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1549112946}
         m_TargetAssemblyTypeName: Fan, Assembly-CSharp
         m_MethodName: SetFanSpeed
         m_Mode: 0
